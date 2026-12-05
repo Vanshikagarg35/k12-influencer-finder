@@ -1,0 +1,73 @@
+{
+  "_note": "THIS IS A TEST DATASET. all names, profiles and posts below are made up for testing the pipeline. they are NOT real linkedin people. urls use test.linkedin.example so nobody confuses them with real ones",
+  "posts": [
+    {
+      "post_url": "https://test.linkedin.example/posts/post-101",
+      "author": "Neha Sharma (TEST)",
+      "date": "2026-11-28",
+      "text": "Selling to schools is not like selling to companies. In K12 B2B Sales the principal is a user but trustee signs the cheque. Took me 3 years to learn this. What has your experience been?"
+    },
+    {
+      "post_url": "https://test.linkedin.example/posts/post-102",
+      "author": "Arjun Mehta (TEST)",
+      "date": "2026-11-25",
+      "text": "Hiring! We are looking for 2 people for K12 B2B Sales role in North India. Experience with CBSE school chains will be a plus. DM me"
+    },
+    {
+      "post_url": "https://test.linkedin.example/posts/post-103",
+      "author": "Priya Nair (TEST)",
+      "date": "2026-11-20",
+      "text": "5 mistakes edtech founders make in k12 b2b sales: 1) pitching in april 2) ignoring the admin staff 3) no pilot ..."
+    },
+    {
+      "post_url": "https://test.linkedin.example/posts/post-104",
+      "author": "Rohit Verma (TEST)",
+      "date": "2026-11-12",
+      "text": "Attended a great school leaders meet in Jaipur. Lots of discussion on K12 B2B Sales cycles and how long schools take to decide on new vendors."
+    },
+    {
+      "post_url": "https://test.linkedin.example/posts/post-105",
+      "author": "Sana Qureshi (TEST)",
+      "date": "2026-11-05",
+      "text": "Our team closed 40 schools this quarter! Huge thanks to the K12 B2B Sales team and all the principals who trusted us."
+    },
+    {
+      "post_url": "https://test.linkedin.example/posts/post-106",
+      "author": "Vikram Singh (TEST)",
+      "date": "2026-10-02",
+      "text": "Old post - K12 B2B Sales tips from my time at a publishing company."
+    },
+    {
+      "post_url": "https://test.linkedin.example/posts/post-107",
+      "author": "Karan Joshi (TEST)",
+      "date": "2026-11-30",
+      "text": "Just launched our new SaaS for hospitals. Excited for whats next!"
+    }
+  ],
+  "comments": [
+    {"post_url": "https://test.linkedin.example/posts/post-101", "name": "Ramesh Iyer (TEST)", "profile_url": "https://test.linkedin.example/in/ramesh-iyer-test", "headline": "Former Principal at Delhi Public School | School Consultant", "location": "Bengaluru, India", "comment": "So true. As a principal i was never the final decision maker for big purchases."},
+    {"post_url": "https://test.linkedin.example/posts/post-101", "name": "Anita Kapoor (TEST)", "profile_url": "https://test.linkedin.example/in/anita-kapoor-test", "headline": "Trustee at Kapoor Education Trust | runs 4 schools in Punjab", "location": "Ludhiana, India", "comment": "As a trustee I can confirm this :)"},
+    {"post_url": "https://test.linkedin.example/posts/post-101", "name": "Dev Patel (TEST)", "profile_url": "https://test.linkedin.example/in/dev-patel-test", "headline": "Software Engineer at a fintech startup", "location": "Pune, India", "comment": "Interesting read"},
+    {"post_url": "https://test.linkedin.example/posts/post-101", "name": "Meera Das (TEST)", "profile_url": "https://test.linkedin.example/in/meera-das-test", "headline": "Education Advisor | Helping schools with accreditation and teacher training", "location": "Kolkata, India", "comment": "Agree, the relationship with management matters more than the product demo"},
+
+    {"post_url": "https://test.linkedin.example/posts/post-102", "name": "Sunil Rao (TEST)", "profile_url": "https://test.linkedin.example/in/sunil-rao-test", "headline": "Sales Executive | Looking for opportunities", "location": "Noida, India", "comment": "Interested"},
+    {"post_url": "https://test.linkedin.example/posts/post-102", "name": "Ramesh Iyer (TEST)", "profile_url": "https://test.linkedin.example/in/ramesh-iyer-test", "headline": "Former Principal at Delhi Public School | School Consultant", "location": "Bengaluru, India", "comment": "Will share with my network of school heads"},
+    {"post_url": "https://test.linkedin.example/posts/post-102", "name": "Pooja Malhotra (TEST)", "profile_url": "https://test.linkedin.example/in/pooja-malhotra-test", "headline": "HR Manager at Retail Co", "location": "Gurugram, India", "comment": "Sharing"},
+
+    {"post_url": "https://test.linkedin.example/posts/post-103", "name": "Farhan Ali (TEST)", "profile_url": "https://test.linkedin.example/in/farhan-ali-test", "headline": "Founder, LearnBox - edtech for K12 schools | Ex-teacher", "location": "Hyderabad, India", "comment": "Point 2 is so underrated!! admin staff can kill your deal"},
+    {"post_url": "https://test.linkedin.example/posts/post-103", "name": "Anita Kapoor (TEST)", "profile_url": "https://test.linkedin.example/in/anita-kapoor-test", "headline": "Trustee at Kapoor Education Trust | runs 4 schools in Punjab", "location": "Ludhiana, India", "comment": "Please dont pitch to us in april haha"},
+    {"post_url": "https://test.linkedin.example/posts/post-103", "name": "Lakshmi Menon (TEST)", "profile_url": "https://test.linkedin.example/in/lakshmi-menon-test", "headline": "Director - Academics, Green Valley Group of Schools (12 campuses)", "location": "Kochi, India", "comment": "Pilots are must for us before any rollout across campuses"},
+    {"post_url": "https://test.linkedin.example/posts/post-103", "name": "Tarun Gupta (TEST)", "profile_url": "https://test.linkedin.example/in/tarun-gupta-test", "headline": "Digital Marketing Freelancer", "location": "", "comment": "Nice post"},
+
+    {"post_url": "https://test.linkedin.example/posts/post-104", "name": "Lakshmi Menon (TEST)", "profile_url": "https://test.linkedin.example/in/lakshmi-menon-test", "headline": "Director - Academics, Green Valley Group of Schools (12 campuses)", "location": "Kochi, India", "comment": "Was a great event, met so many school leaders"},
+    {"post_url": "https://test.linkedin.example/posts/post-104", "name": "Harish Chandra (TEST)", "profile_url": "https://test.linkedin.example/in/harish-chandra-test", "headline": "Retired Principal (32 yrs) | Mentor to school leaders", "location": "Jaipur, India", "comment": "Thank you for coming Rohit ji"},
+    {"post_url": "https://test.linkedin.example/posts/post-104", "name": "Nikhil Bansal (TEST)", "profile_url": "https://test.linkedin.example/in/nikhil-bansal-test", "headline": "Owner, Bansal International School", "location": "Jaipur, India", "comment": "Decision takes long because we have to see budget for whole year"},
+
+    {"post_url": "https://test.linkedin.example/posts/post-105", "name": "Farhan Ali (TEST)", "profile_url": "https://test.linkedin.example/in/farhan-ali-test", "headline": "Founder, LearnBox - edtech for K12 schools | Ex-teacher", "location": "Hyderabad, India", "comment": "Congrats Sana!"},
+    {"post_url": "https://test.linkedin.example/posts/post-105", "name": "Ritu Saxena (TEST)", "profile_url": "https://test.linkedin.example/in/ritu-saxena-test", "headline": "Partnerships Manager | Works with 200+ schools across MP and UP", "location": "Bhopal, India", "comment": "Amazing numbers, congratulations to the team"},
+    {"post_url": "https://test.linkedin.example/posts/post-105", "name": "Dev Patel (TEST)", "profile_url": "https://test.linkedin.example/in/dev-patel-test", "headline": "Software Engineer at a fintech startup", "location": "Pune, India", "comment": "Congrats"},
+
+    {"post_url": "https://test.linkedin.example/posts/post-106", "name": "Old Commenter (TEST)", "profile_url": "https://test.linkedin.example/in/old-commenter-test", "headline": "Book Publisher", "location": "Delhi, India", "comment": "good tips"},
+    {"post_url": "https://test.linkedin.example/posts/post-107", "name": "Hospital Guy (TEST)", "profile_url": "https://test.linkedin.example/in/hospital-guy-test", "headline": "Hospital Administrator", "location": "Chennai, India", "comment": "congrats karan"}
+  ]
+}
