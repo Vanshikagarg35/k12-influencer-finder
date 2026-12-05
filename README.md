@@ -2,6 +2,8 @@
 
 EDXSO intern assignment - finds people from school ecosystem who comment on linkedin posts for a phrase (default "K12 B2B Sales") and ranks them.
 
+live app: https://k12-influencer-finder-vanshika.streamlit.app
+
 **Note on data:** linkedin dosent have public api for post search/comments and scraping is not allowed, so I havent scraped anything. There are 2 options -
 - test dataset in `data/test_dataset.json` (fake people, all marked TEST, urls are test.linkedin.example)
 - or put post urls + commenters yourself in the csv templates in data folder and use `--mode manual`
