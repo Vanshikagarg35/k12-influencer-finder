@@ -201,6 +201,32 @@ def rank(people, env):
 
 # ---------- step 6: results ----------
 
+def scrub(text, words):
+    # remove person name / organisation from llm text before it goes in the public file
+    if not text:
+        return text
+    for w in words:
+        if w and len(w) > 2:
+            text = re.sub(re.escape(w), "[hidden]", text, flags=re.I)
+    return text
+
+
+def make_public(posts_doc, results):
+    # public version for the repo / live app: no names, no profile links, no headline, no comment text
+    people = []
+    for n, p in enumerate(results, 1):
+        words = (p.get("name") or "").split() + [p.get("name"), p.get("organisation")]
+        people.append({"name": "Commenter " + str(n), "role": scrub(p.get("role"), words),
+                       "indicators": [scrub(i, words) for i in p["indicators"]], "relevance_score": p["relevance_score"],
+                       "explanation": scrub(p["explanation"], words), "low_signal_comment": p["low_signal_comment"],
+                       "commented_on": p["commented_on"]})
+    pp = os.path.join(HERE, "data", "real_results_public.json")
+    with open(pp, "w", encoding="utf-8") as f:
+        json.dump({"phrase": posts_doc["phrase"], "data_source": "real LinkedIn data (names and profile links hidden)",
+                   "posts": posts_doc["posts"], "people": people}, f, indent=2, ensure_ascii=False)
+    print("  (public, naam hidden) " + pp)
+
+
 def save(posts_doc, results):
     os.makedirs(OUT_DIR, exist_ok=True)
     jp = os.path.join(OUT_DIR, "real_results.json")
@@ -226,6 +252,7 @@ def save(posts_doc, results):
         f.write("\n## Top 10 people\n\n| Rank | Name | Role | Score | Why | Evidence |\n|---|---|---|---|---|---|\n")
         for r, p in enumerate(results[:10], 1):
             f.write(f"| {r} | [{p['name']}]({p['profile_url']}) | {p['role'] or ''} | {p['relevance_score']} | {p['explanation']} | {p['evidence'] or ''} |\n")
+    make_public(posts_doc, results)
     print("\nSave ho gaya:\n  " + cp + "\n  " + jp + "\n  " + mp)
 
 

@@ -25,4 +25,4 @@ sorted by score. explanation is built from the tags + which target line matched 
 - weights not tuned properly
 - comments like "congrats" dont give much info
 
-**Personal data** - only keeping name, url, headline, location and post. output folder is in gitignore. real data should follow DPDP act/GDPR and be deleted after use.
+**Personal data** - only keeping name, url, headline, location and post. output folder is in gitignore. on the live app the real results come from streamlit secrets, not from the repo. real data should follow DPDP act/GDPR and be deleted after use.

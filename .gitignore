@@ -2,3 +2,5 @@ __pycache__/
 output/
 venv/
 .env
+
+data/real_results_public.json
