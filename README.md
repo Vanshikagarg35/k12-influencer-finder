@@ -35,8 +35,8 @@ LinkedIn has no public API for phrase search or comments, so:
 2. **Comments and replies:** fetched with an Apify actor (`harvestapi/linkedin-post-comments`) that needs no LinkedIn login or cookies.
    Raw output is cached in `data/real/raw_comments.json` so the demo runs again with the same data.
    (No replies were found under these 5 posts.)
-3. **Test mode:** `data/test_dataset.json` is a clearly labelled fake dataset (all marked TEST) to try the app without any keys.
-4. **Manual mode:** CSV templates in `data/` for your own post/comment exports.
+3. **Test mode (command line only, `main.py`):** `data/test_dataset.json` is a clearly labelled fake dataset (all marked TEST) to try the app without any keys.
+4. **Manual mode (command line only):** CSV templates in `data/` for your own post/comment exports.
 
 ## How the ranking works
 
