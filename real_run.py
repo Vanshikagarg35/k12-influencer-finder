@@ -152,7 +152,7 @@ def llm_batch(batch, env):
     model = env.get("GROQ_MODEL") or "openai/gpt-oss-120b"
     data = [{"id": i, "headline": p["headline"], "comments": p["comments"][:3], "low_signal_comment": p["low_signal_comment"],
              "posts_commented": len(p["commented_on"])} for i, p in batch]
-    body = {"model": model, "temperature": 0.1, "response_format": {"type": "json_object"},
+    body = {"model": model, "temperature": 0, "seed": 42, "response_format": {"type": "json_object"},
             "messages": [{"role": "system", "content": RUBRIC}, {"role": "user", "content": json.dumps(data, ensure_ascii=False)}]}
     for attempt in range(4):
         try:
