@@ -4,6 +4,7 @@ import json
 
 st.title("School Influencer Finder")
 st.write("people commenting on linkedin posts for a phrase, ranked by relevance")
+phrase = st.text_input("Enter phrase", "K12 B2B Sales")
 
 
 def load_real_results():
@@ -30,7 +31,10 @@ data = load_real_results()
 if data is None:
     st.error("Real results not found. Run real_run.py first (or add REAL_RESULTS_B64 in Streamlit secrets).")
     st.stop()
-st.write("**Phrase:**", data["phrase"])
+if phrase.strip().lower() != data["phrase"].strip().lower():
+    st.warning("Real run is ready for \"" + data["phrase"] + "\". For a new phrase: pick 5 posts for it in data/real_posts.json "
+               "and run real_run.py, then the results show here.")
+    st.stop()
 rposts = data["posts"]
 hidden = "profile_url" not in data["people"][0]
 if hidden:
