@@ -56,7 +56,7 @@ def fetch_comments(post_urls, token):
     items = http_json(url, inp, timeout=600)
     os.makedirs(os.path.dirname(RAW_FILE), exist_ok=True)
     with open(RAW_FILE, "w", encoding="utf-8") as f:
-        json.dump({"fetched_at": datetime.now().isoformat(timespec="seconds"), "actor": ACTOR, "scrape_replies": True,
+        json.dump({"fetched_at": datetime.now().isoformat(timespec="seconds"), "actor": ACTOR, "with_replies": True,
                    "items": items}, f, indent=1, ensure_ascii=False)
     print(f"  {len(items)} comments mile, save: {RAW_FILE}")
     return items
@@ -234,7 +234,7 @@ def main():
     posts_doc = json.load(open(POSTS_FILE, encoding="utf-8"))
     posts = posts_doc["posts"]
     cache = json.load(open(RAW_FILE, encoding="utf-8")) if os.path.exists(RAW_FILE) else None
-    use_cache = cache is not None and "--refresh" not in sys.argv and (cache.get("scrape_replies") or "--cached" in sys.argv)
+    use_cache = cache is not None and "--refresh" not in sys.argv and ((cache.get("with_replies") or cache.get("scrape_replies")) or "--cached" in sys.argv)
     if use_cache:
         items = cache["items"]
         print(f"Saved data use kar rahe hain ({cache.get('fetched_at')}): {len(items)} comments + replies")
